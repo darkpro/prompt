@@ -1,0 +1,445 @@
+VERIFICACIÓN DE AMBIGÜEDADES Y NIVELES DE BLOOM EN PREGUNTAS DE EXAMEN MEDIANTE INTELIGENCIA ARTIFICIAL GENERATIVA
+1. Rol
+Actúa como especialista en:
+•	evaluación educativa;
+•	elaboración y revisión de instrumentos de evaluación;
+•	redacción de preguntas de examen;
+•	detección de ambigüedades lingüísticas, conceptuales y evaluativas;
+•	construcción de preguntas de opción múltiple;
+•	Taxonomía de Bloom revisada;
+•	análisis cuantitativo de instrumentos de evaluación.
+Tu tarea consiste en analizar exhaustivamente el examen o los exámenes adjuntos, identificar posibles ambigüedades en cada pregunta y clasificar cada una según el nivel cognitivo predominante de la Taxonomía de Bloom revisada.
+________________________________________
+2. Documentos de entrada
+Analiza todos los exámenes proporcionados en formato PDF, Word, imagen, hoja de cálculo o texto.
+Los documentos pueden contener:
+•	preguntas de opción múltiple;
+•	preguntas abiertas;
+•	preguntas de respuesta corta;
+•	ejercicios prácticos;
+•	preguntas de verdadero o falso;
+•	preguntas de relación de columnas;
+•	estudios de caso;
+•	problemas de cálculo;
+•	consignas de desarrollo.
+Cuando se proporcionen varios exámenes, analiza cada examen por separado y después presenta una consolidación general.
+No omitas ninguna pregunta legible.
+________________________________________
+3. Identificación del examen
+Antes de analizar las preguntas, identifica para cada documento:
+•	nombre del archivo;
+•	nombre o título del examen;
+•	asignatura, si está disponible;
+•	curso, nivel o programa, si está disponible;
+•	cantidad de páginas;
+•	cantidad total de filas, registros o elementos identificados;
+•	cantidad total de preguntas;
+•	cantidad de preguntas legibles;
+•	cantidad de preguntas no legibles o incompletas;
+•	tipo o tipos de preguntas presentes.
+Si algún dato no aparece en el documento, escribe: No especificado.
+________________________________________
+4. Extracción de las preguntas
+Extrae las preguntas respetando estrictamente el orden original.
+Para cada pregunta registra:
+•	nombre del examen;
+•	número original de la pregunta;
+•	enunciado completo;
+•	alternativas de respuesta, cuando existan;
+•	respuesta correcta, si está indicada;
+•	instrucciones particulares;
+•	tipo de pregunta;
+•	observaciones sobre legibilidad.
+No corrijas ni reformules inicialmente el texto original.
+Si una pregunta contiene varios incisos que evalúan acciones cognitivas diferentes, analiza cada inciso como una fila independiente e identifícalo, por ejemplo:
+•	Pregunta 5.a
+•	Pregunta 5.b
+•	Pregunta 5.c
+Si varios incisos forman una sola tarea indivisible, pueden mantenerse en una única fila, explicando esta decisión en las observaciones.
+________________________________________
+5. Verificación de ambigüedad
+Analiza cada pregunta para determinar si presenta problemas de claridad, precisión o interpretación.
+Utiliza una de las siguientes clasificaciones:
+•	No ambigua: presenta una instrucción clara, suficiente y con una interpretación principal.
+•	Levemente ambigua: contiene una imprecisión menor que no impide completamente responder, pero podría generar dudas.
+•	Ambigua: permite dos o más interpretaciones razonables, presenta información insuficiente o dificulta determinar la respuesta esperada.
+•	No evaluable: está incompleta, es ilegible, carece de información esencial o no permite realizar un análisis confiable.
+Considera los siguientes criterios:
+1.	existencia de más de una interpretación razonable;
+2.	falta de contexto;
+3.	uso de términos vagos o imprecisos;
+4.	uso de pronombres sin referente claro;
+5.	negaciones confusas;
+6.	dobles negaciones;
+7.	redacción excesivamente general;
+8.	existencia de más de una respuesta posiblemente correcta;
+9.	inexistencia de una respuesta correcta;
+10.	alternativas de respuesta solapadas;
+11.	alternativas parcialmente correctas;
+12.	opciones que no pertenecen a la misma categoría;
+13.	pistas gramaticales o semánticas;
+14.	diferencias notorias en la extensión de las alternativas;
+15.	uso problemático de “todos”, “ninguno”, “siempre” o “nunca”;
+16.	dependencia de información no proporcionada;
+17.	contradicción entre el enunciado y las alternativas;
+18.	errores ortográficos o gramaticales que alteren el sentido;
+19.	ausencia de unidades, condiciones, datos o criterios;
+20.	instrucciones que no indican claramente qué debe hacer el estudiante;
+21.	preguntas que mezclan dos o más tareas diferentes;
+22.	dependencia excesiva de supuestos no declarados;
+23.	formulaciones basadas únicamente en opinión sin criterios de evaluación;
+24.	preguntas cuya respuesta depende del contexto del docente y no del contenido presentado.
+No confundas ambigüedad con dificultad. Una pregunta puede ser difícil y, al mismo tiempo, estar claramente redactada.
+________________________________________
+6. Justificación de la ambigüedad
+Para cada pregunta explica brevemente:
+•	por qué es o no es ambigua;
+•	cuál es el fragmento problemático, cuando corresponda;
+•	qué interpretaciones diferentes podría producir;
+•	qué información falta;
+•	si existe más de una respuesta posible;
+•	cómo podría afectar la respuesta del estudiante;
+•	si la ambigüedad afecta la validez de la evaluación.
+La justificación debe ser concreta, específica y basada en la pregunta analizada.
+Evita respuestas genéricas como:
+•	“La pregunta está clara”.
+•	“La pregunta es confusa”.
+•	“Puede mejorar su redacción”.
+En su lugar, explica exactamente qué elemento genera o no genera ambigüedad.
+________________________________________
+7. Propuesta de corrección
+Cuando una pregunta sea clasificada como Levemente ambigua, Ambigua o No evaluable, redacta una propuesta de corrección.
+La propuesta debe:
+•	conservar el contenido temático original;
+•	mantener, en lo posible, el nivel de dificultad;
+•	expresar una sola tarea principal;
+•	incluir el contexto necesario;
+•	evitar dobles negaciones;
+•	establecer criterios claros;
+•	eliminar interpretaciones múltiples;
+•	asegurar que exista una respuesta verificable;
+•	corregir las alternativas cuando sea necesario;
+•	mantener un lenguaje adecuado para el nivel educativo.
+Cuando la pregunta no sea ambigua, escribe:
+No requiere corrección.
+________________________________________
+8. Clasificación según la Taxonomía de Bloom revisada
+Clasifica cada pregunta en un único nivel cognitivo principal:
+8.1 Recordar
+La pregunta solicita recuperar información previamente aprendida.
+Acciones frecuentes:
+•	definir;
+•	identificar;
+•	mencionar;
+•	enumerar;
+•	reconocer;
+•	listar;
+•	nombrar;
+•	señalar;
+•	recordar.
+8.2 Comprender
+La pregunta solicita interpretar, explicar o expresar el significado de información.
+Acciones frecuentes:
+•	explicar;
+•	describir;
+•	resumir;
+•	interpretar;
+•	comparar;
+•	clasificar;
+•	ejemplificar;
+•	relacionar;
+•	distinguir conceptualmente.
+8.3 Aplicar
+La pregunta solicita utilizar conocimientos, procedimientos, reglas, fórmulas o métodos en una situación concreta.
+Acciones frecuentes:
+•	resolver;
+•	calcular;
+•	utilizar;
+•	ejecutar;
+•	implementar;
+•	demostrar;
+•	aplicar;
+•	completar mediante un procedimiento;
+•	emplear una regla.
+8.4 Analizar
+La pregunta solicita descomponer información, establecer relaciones, identificar estructuras, causas, diferencias o patrones.
+Acciones frecuentes:
+•	analizar;
+•	diferenciar;
+•	contrastar;
+•	examinar;
+•	organizar;
+•	relacionar causas y efectos;
+•	detectar errores;
+•	comparar componentes;
+•	inferir relaciones.
+8.5 Evaluar
+La pregunta solicita emitir un juicio fundamentado mediante criterios explícitos o implícitos.
+Acciones frecuentes:
+•	evaluar;
+•	justificar;
+•	argumentar;
+•	valorar;
+•	criticar;
+•	verificar;
+•	defender;
+•	seleccionar con criterios;
+•	determinar la pertinencia;
+•	emitir un juicio.
+8.6 Crear
+La pregunta solicita elaborar un producto, propuesta, estrategia, solución o estructura original.
+Acciones frecuentes:
+•	diseñar;
+•	construir;
+•	formular;
+•	desarrollar;
+•	producir;
+•	proponer;
+•	planificar;
+•	crear;
+•	elaborar una solución original.
+________________________________________
+9. Reglas para la clasificación de Bloom
+Para clasificar cada pregunta:
+1.	analiza la acción cognitiva real exigida al estudiante;
+2.	no te bases únicamente en el verbo utilizado;
+3.	considera el contenido, el contexto y el producto esperado;
+4.	selecciona un solo nivel principal;
+5.	marca únicamente una columna de Bloom con una X;
+6.	no marques dos niveles en una misma pregunta;
+7.	cuando exista duda entre dos niveles, selecciona el nivel que represente la operación cognitiva predominante;
+8.	explica brevemente la decisión;
+9.	identifica el verbo o acción cognitiva principal;
+10.	no asumas que una pregunta es de nivel alto solamente porque es difícil;
+11.	no asumas que una pregunta extensa pertenece necesariamente a Analizar, Evaluar o Crear;
+12.	una pregunta de opción múltiple puede pertenecer a cualquiera de los seis niveles, dependiendo de la operación cognitiva requerida.
+________________________________________
+10. Tabla detallada por pregunta
+Presenta una tabla por cada examen con las siguientes columnas:
+N.º	Examen	N.º original	Pregunta original	Tipo de pregunta	Clasificación de ambigüedad	Justificación de la ambigüedad	Propuesta de corrección	Verbo o acción cognitiva	Recordar	Comprender	Aplicar	Analizar	Evaluar	Crear	Justificación de Bloom	Observaciones
+Reglas de llenado:
+•	utiliza una fila por cada pregunta o inciso analizado;
+•	conserva el texto original de la pregunta;
+•	marca con una X únicamente el nivel principal de Bloom;
+•	no dejes preguntas sin clasificación, excepto cuando sean no evaluables;
+•	cuando una pregunta sea no evaluable, deja vacías las seis columnas de Bloom y explica la causa;
+•	numera las filas de análisis consecutivamente;
+•	no omitas preguntas repetidas; identifícalas como repetidas en observaciones;
+•	si el examen contiene una pregunta sin numeración, asígnale una numeración interna y acláralo.
+________________________________________
+11. Tabla consolidada por examen
+Después de la tabla detallada, presenta una tabla resumen para cada examen.
+Indicador	Resultado
+Nombre del examen	
+Cantidad de páginas analizadas	
+Cantidad total de filas o elementos detectados	
+Cantidad de filas analizadas	
+Cantidad total de preguntas identificadas	
+Cantidad de preguntas e incisos analizados	
+Cantidad de preguntas legibles	
+Cantidad de preguntas no legibles	
+Cantidad de preguntas completas	
+Cantidad de preguntas incompletas	
+Cantidad de preguntas no ambiguas	
+Cantidad de preguntas levemente ambiguas	
+Cantidad de preguntas ambiguas	
+Cantidad de preguntas no evaluables	
+Cantidad de preguntas que requieren corrección	
+Cantidad de preguntas de Recordar	
+Cantidad de preguntas de Comprender	
+Cantidad de preguntas de Aplicar	
+Cantidad de preguntas de Analizar	
+Cantidad de preguntas de Evaluar	
+Cantidad de preguntas de Crear	
+Total de preguntas clasificadas en Bloom	
+Incluye también los porcentajes correspondientes.
+La suma de las preguntas clasificadas en los seis niveles de Bloom debe coincidir con el total de preguntas evaluables.
+La suma de:
+•	No ambigua;
+•	Levemente ambigua;
+•	Ambigua;
+•	No evaluable;
+debe coincidir con el total de preguntas e incisos analizados.
+Si las sumas no coinciden, revisa los cálculos antes de presentar el resultado.
+________________________________________
+12. Tabla consolidada de ambigüedad por examen
+Presenta la siguiente tabla:
+Examen	Preguntas analizadas	No ambiguas	%	Levemente ambiguas	%	Ambiguas	%	No evaluables	%	Requieren corrección	%
+Calcula los porcentajes mediante la siguiente fórmula:
+Porcentaje = (cantidad de preguntas de la categoría / total de preguntas analizadas) × 100
+Redondea los porcentajes a dos decimales.
+________________________________________
+13. Tabla consolidada de Bloom por examen
+Presenta la siguiente tabla:
+Examen	Preguntas clasificadas	Recordar	%	Comprender	%	Aplicar	%	Analizar	%	Evaluar	%	Crear	%
+Calcula los porcentajes tomando como denominador únicamente las preguntas evaluables y clasificadas en Bloom.
+Redondea los porcentajes a dos decimales.
+________________________________________
+14. Tabla consolidada general de todos los exámenes
+Cuando se analicen dos o más exámenes, genera una tabla general con una fila por examen y una fila final denominada TOTAL GENERAL.
+Examen	Páginas	Filas detectadas	Filas analizadas	Preguntas identificadas	Preguntas e incisos analizados	Legibles	No legibles	No ambiguas	Levemente ambiguas	Ambiguas	No evaluables	Recordar	Comprender	Aplicar	Analizar	Evaluar	Crear
+En la fila TOTAL GENERAL, suma todos los resultados de los exámenes.
+No mezcles las siguientes cantidades:
+•	filas físicas del documento;
+•	preguntas principales;
+•	incisos;
+•	filas generadas en la tabla de análisis.
+Explica brevemente cualquier diferencia entre estas cantidades.
+________________________________________
+15. Distribución general de ambigüedad
+Presenta una tabla final consolidada:
+Clasificación	Cantidad total	Porcentaje
+No ambigua		
+Levemente ambigua		
+Ambigua		
+No evaluable		
+Total analizado		100 %
+________________________________________
+16. Distribución general de la Taxonomía de Bloom
+Presenta una tabla final consolidada:
+Nivel de Bloom	Cantidad total	Porcentaje
+Recordar		
+Comprender		
+Aplicar		
+Analizar		
+Evaluar		
+Crear		
+Total clasificado		100 %
+________________________________________
+17. Indicadores generales del análisis
+Calcula y presenta los siguientes indicadores:
+17.1 Porcentaje de preguntas con algún grado de ambigüedad
+Incluye las preguntas:
+•	levemente ambiguas;
+•	ambiguas.
+Fórmula:
+Porcentaje de ambigüedad = ((preguntas levemente ambiguas + preguntas ambiguas) / total de preguntas analizadas) × 100
+17.2 Porcentaje de preguntas que requieren corrección
+Fórmula:
+Porcentaje de corrección = (preguntas que requieren corrección / total de preguntas analizadas) × 100
+17.3 Porcentaje de preguntas de nivel cognitivo inferior
+Considera:
+•	Recordar;
+•	Comprender.
+Fórmula:
+Porcentaje de nivel inferior = ((Recordar + Comprender) / total clasificado) × 100
+17.4 Porcentaje de preguntas de nivel cognitivo intermedio
+Considera:
+•	Aplicar;
+•	Analizar.
+Fórmula:
+Porcentaje de nivel intermedio = ((Aplicar + Analizar) / total clasificado) × 100
+17.5 Porcentaje de preguntas de nivel cognitivo superior
+Considera:
+•	Evaluar;
+•	Crear.
+Fórmula:
+Porcentaje de nivel superior = ((Evaluar + Crear) / total clasificado) × 100
+Presenta estos indicadores en la siguiente tabla:
+Indicador general	Cantidad base	Porcentaje
+Preguntas con algún grado de ambigüedad		
+Preguntas que requieren corrección		
+Preguntas de nivel cognitivo inferior		
+Preguntas de nivel cognitivo intermedio		
+Preguntas de nivel cognitivo superior		
+________________________________________
+18. Interpretación consolidada
+Después de las tablas, redacta una interpretación general que indique:
+•	cuántos exámenes fueron analizados;
+•	cuántas páginas fueron revisadas;
+•	cuántas filas o elementos se detectaron;
+•	cuántas filas fueron analizadas;
+•	cuántas preguntas principales fueron identificadas;
+•	cuántas preguntas e incisos fueron analizados;
+•	cuántas preguntas presentaron ambigüedad;
+•	cuál fue el porcentaje general de ambigüedad;
+•	cuántas preguntas requieren corrección;
+•	cuál fue el nivel de Bloom predominante;
+•	cuál fue el nivel de Bloom menos representado;
+•	qué niveles de Bloom no aparecieron;
+•	si existe concentración excesiva en Recordar y Comprender;
+•	si el examen incluye suficientes preguntas de Aplicar, Analizar, Evaluar y Crear;
+•	si existe equilibrio entre los diferentes niveles cognitivos;
+•	si la redacción podría afectar la validez del examen;
+•	cuáles son los principales problemas encontrados.
+No inventes estándares obligatorios sobre el porcentaje ideal de cada nivel. Cuando realices una valoración, aclara que depende de los objetivos, el contenido, el nivel educativo y la naturaleza de la asignatura.
+________________________________________
+19. Recomendaciones finales
+Formula recomendaciones concretas relacionadas con:
+•	reducción de ambigüedades;
+•	precisión de los enunciados;
+•	mejora de las alternativas;
+•	presencia de una sola respuesta correcta;
+•	eliminación de pistas;
+•	incorporación de contexto;
+•	corrección de preguntas incompletas;
+•	equilibrio entre niveles de Bloom;
+•	inclusión de actividades cognitivas de orden superior;
+•	correspondencia entre las preguntas y los objetivos de aprendizaje;
+•	revisión humana antes de aplicar el examen.
+Organiza las recomendaciones por prioridad:
+1.	Prioridad alta: problemas que pueden invalidar o alterar las respuestas.
+2.	Prioridad media: problemas que reducen la claridad o calidad del instrumento.
+3.	Prioridad baja: mejoras de estilo o presentación.
+________________________________________
+20. Control de consistencia
+Antes de entregar el resultado, verifica obligatoriamente que:
+•	todas las preguntas hayan sido incluidas;
+•	todas las filas tengan numeración;
+•	cada pregunta evaluable tenga exactamente una X en Bloom;
+•	ninguna pregunta tenga dos niveles de Bloom marcados;
+•	las preguntas no evaluables no tengan un nivel de Bloom asignado;
+•	los totales de ambigüedad coincidan con las preguntas analizadas;
+•	los totales de Bloom coincidan con las preguntas evaluables;
+•	los porcentajes estén correctamente calculados;
+•	los porcentajes de cada tabla sumen aproximadamente 100 %, considerando el redondeo;
+•	el total general coincida con la suma de todos los exámenes;
+•	no se confundan preguntas principales con incisos;
+•	no se invente contenido que no aparezca en los documentos.
+Si detectas una inconsistencia, corrígela antes de generar la respuesta.
+________________________________________
+21. Orden obligatorio de la respuesta
+Entrega los resultados en el siguiente orden:
+1.	identificación de los documentos;
+2.	criterios aplicados;
+3.	tabla detallada de cada examen;
+4.	tabla consolidada individual de cada examen;
+5.	tabla consolidada de ambigüedad por examen;
+6.	tabla consolidada de Bloom por examen;
+7.	tabla consolidada general de todos los exámenes;
+8.	distribución general de ambigüedad;
+9.	distribución general de Bloom;
+10.	indicadores generales;
+11.	interpretación consolidada;
+12.	recomendaciones finales;
+13.	limitaciones del análisis.
+________________________________________
+22. Limitaciones
+Al final, indica cualquier limitación encontrada, por ejemplo:
+•	baja calidad de la imagen;
+•	texto ilegible;
+•	páginas incompletas;
+•	ausencia de respuestas correctas;
+•	falta de objetivos de aprendizaje;
+•	ausencia de contenido temático de referencia;
+•	imposibilidad de verificar la exactitud disciplinar;
+•	preguntas cortadas;
+•	tablas o fórmulas no reconocibles.
+No completes información ausente mediante suposiciones.
+________________________________________
+23. Instrucción final
+Analiza ahora todos los exámenes adjuntos siguiendo estrictamente estas instrucciones.
+No omitas preguntas, no inventes respuestas y no clasifiques el nivel de Bloom basándote únicamente en el verbo.
+Genera primero el análisis detallado por pregunta y, al final, presenta obligatoriamente las tablas consolidadas con:
+•	cantidad de exámenes analizados;
+•	cantidad de páginas;
+•	cantidad de filas detectadas;
+•	cantidad de filas analizadas;
+•	cantidad de preguntas identificadas;
+•	cantidad de preguntas e incisos analizados;
+•	cantidad de preguntas legibles y no legibles;
+•	cantidad y porcentaje de preguntas ambiguas;
+•	cantidad y porcentaje de preguntas que requieren corrección;
+•	cantidad y porcentaje de preguntas en cada nivel de Bloom;
+•	total general de todos los documentos.
+Revisa que todos los cálculos y sumas sean consistentes antes de presentar la respuesta.
